@@ -1,0 +1,62 @@
+{
+  "Aries": {
+    "personality": "Bold, energetic, action-first, competitive.",
+    "strengths": "Leadership, courage, momentum, optimism.",
+    "challenges": "Impatience, impulsiveness, reactivity."
+  },
+  "Taurus": {
+    "personality": "Reliable, grounded, loyal, comfort-seeking.",
+    "strengths": "Patience, practicality, determination, steadiness.",
+    "challenges": "Stubbornness, resistance to change, over-attachment."
+  },
+  "Gemini": {
+    "personality": "Curious, expressive, adaptable, witty.",
+    "strengths": "Communication, versatility, social intelligence, creativity.",
+    "challenges": "Restlessness, inconsistency, scattered focus."
+  },
+  "Cancer": {
+    "personality": "Protective, intuitive, sensitive, nurturing.",
+    "strengths": "Empathy, loyalty, emotional intelligence, care.",
+    "challenges": "Moodiness, defensiveness, withdrawal."
+  },
+  "Leo": {
+    "personality": "Warm, confident, expressive, generous.",
+    "strengths": "Leadership, charisma, creativity, heart-centered action.",
+    "challenges": "Pride, stubbornness, need for recognition."
+  },
+  "Virgo": {
+    "personality": "Analytical, thoughtful, detail-oriented, helpful.",
+    "strengths": "Practicality, discernment, service, consistency.",
+    "challenges": "Overthinking, perfectionism, self-criticism."
+  },
+  "Libra": {
+    "personality": "Diplomatic, balanced, sociable, harmony-seeking.",
+    "strengths": "Fairness, relationship-building, taste, cooperation.",
+    "challenges": "Indecision, people-pleasing, avoidance of conflict."
+  },
+  "Scorpio": {
+    "personality": "Intense, perceptive, private, transformative.",
+    "strengths": "Focus, resilience, emotional depth, strategic thinking.",
+    "challenges": "Suspicion, control issues, emotional extremes."
+  },
+  "Sagittarius": {
+    "personality": "Adventurous, philosophical, blunt, freedom-loving.",
+    "strengths": "Optimism, vision, honesty, exploration.",
+    "challenges": "Restlessness, tactlessness, overpromising."
+  },
+  "Capricorn": {
+    "personality": "Disciplined, ambitious, reserved, responsible.",
+    "strengths": "Persistence, structure, maturity, long-term focus.",
+    "challenges": "Rigidity, pessimism, emotional guardedness."
+  },
+  "Aquarius": {
+    "personality": "Independent, unconventional, insightful, future-minded.",
+    "strengths": "Innovation, objectivity, originality, social vision.",
+    "challenges": "Detachment, unpredictability, resistance to emotional vulnerability."
+  },
+  "Pisces": {
+    "personality": "Compassionate, imaginative, intuitive, gentle.",
+    "strengths": "Creativity, empathy, spiritual sensitivity, healing energy.",
+    "challenges": "Escapism, blurred boundaries, confusion."
+  }
+}
